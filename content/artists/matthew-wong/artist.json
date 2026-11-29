@@ -1,0 +1,131 @@
+{
+  "name": "Matthew Wong",
+  "nativeName": "王俊傑",
+  "born": 1984,
+  "died": 2019,
+  "birthplace": "Toronto, Ontario, Canada",
+  "basedIn": "Edmonton, Alberta (earlier Hong Kong)",
+  "nationality": "Canadian",
+  "categories": [
+    "painting"
+  ],
+  "mediums": [
+    "Painting",
+    "Gouache",
+    "Ink"
+  ],
+  "tags": [
+    "Self-taught",
+    "Imagined landscape",
+    "Colour",
+    "Pattern and mark-making",
+    "Post-Impressionism",
+    "Chinese literati painting",
+    "Night and solitude"
+  ],
+  "bio": "Matthew Wong was born in Toronto in 1984 and grew up between Canada and Hong Kong, where his family lived from when he was seven until he was fifteen. He took a degree in cultural anthropology at the University of Michigan in 2007, then returned to Hong Kong and enrolled in the photography MFA at the City University of Hong Kong's School of Creative Media, finishing in 2013. By then he had lost interest in the camera and started drawing, then ink painting, then oils, teaching himself from library books, online forums and conversations with painters he met on Facebook. He began painting landscapes around 2014 and had his first solo show at the Hong Kong Visual Arts Centre in 2015. In 2016 he settled in Edmonton. The Dallas Museum of Art bought The West (2017) at the Dallas Art Fair, the only museum purchase in his lifetime, and his first New York solo show at Karma in 2018 drew wide critical praise. Further shows followed at Massimo De Carlo, Hong Kong (Day by Night, 2019) and Karma (Blue, 2019–20). He died in Edmonton in October 2019, aged 35, after only about six years of painting. Posthumous museum exhibitions include Blue View at the Art Gallery of Ontario (2021), the retrospective The Realm of Appearances at the Dallas Museum of Art (2022–23), and Matthew Wong | Vincent van Gogh: Painting as a Last Resort at the Van Gogh Museum, Amsterdam (2024). His estate is managed by the Matthew Wong Foundation.",
+  "studyNotes": [
+    "Build the picture out of marks. Wong fills whole areas with one repeated touch: dots, dashes, dabs, combed strokes. Look at the speckled birch trunks in Day 3 (2018) or the beaded sky in Mili's Corner (2019). Try a landscape where every zone has its own mark and the marks do the describing.",
+    "Paint the place you can't go. His landscapes are invented, not observed, mixing memories of Hong Kong and the Canadian prairie with scenes from other paintings. Paths and rivers wind into the distance and are almost always empty, or hold one tiny figure. Ask who the picture is for, and where the viewer is standing.",
+    "Borrow openly from two traditions. Karma's bio traces his sources from ink-wash literati painting to Van Gogh and Soutine. Compare the stacked, flat space and repeated texture strokes of a Chinese mountain scroll with the dotted fields in River at Dusk (2018). Copy a master's composition, then repaint it in your own marks.",
+    "Let colour set the emotional temperature. Compare the high-key oranges of Day 3 with the near-black Dark Reverie (2018) and the all-blue A Dream (2019). His last show, Blue, was built around a single colour. Paint the same motif twice in opposite palettes and note what changes in the mood.",
+    "Learn in public, fast. Wong had no art school training in painting; he posted work online, asked questions and absorbed what he read. Look at how far he moved between Morning Landscape (2017), with its crowded thick impasto, and the calmer, flatter A Dream two years later. Keep a dated sequence of your own work so the changes are visible."
+  ],
+  "myNotes": [],
+  "recommendedBy": null,
+  "seenAt": null,
+  "status": "to-study",
+  "addedOn": "2026-11-29",
+  "links": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Matthew_Wong"
+    },
+    {
+      "label": "Karma, New York",
+      "url": "https://karmakarma.org/artists/matthew-wong/bio/"
+    },
+    {
+      "label": "Dallas Museum of Art: The Realm of Appearances",
+      "url": "https://matthewwong.dma.org"
+    },
+    {
+      "label": "Van Gogh Museum: Matthew Wong",
+      "url": "https://vangoghmuseum.nl/en/art-and-stories/stories/matthew-wong-special/artistic-development"
+    },
+    {
+      "label": "Hyperallergic: Matthew Wong's Hallucinatory Pilgrimages (2018)",
+      "url": "https://hyperallergic.com/439090/matthew-wong-karma-2018/"
+    }
+  ],
+  "portrait": null,
+  "videos": [],
+  "works": [
+    {
+      "title": "Morning Landscape",
+      "kind": "painting",
+      "year": "2017",
+      "medium": "Oil on canvas",
+      "dimensions": "91.4 × 121.9 cm",
+      "collection": null,
+      "file": "01-morning-landscape.jpg",
+      "credit": "© Matthew Wong Foundation / Artists Rights Society (ARS), New York. Courtesy Karma, New York",
+      "sourceUrl": "https://karmakarma.org/2019/04/05/matthew-wong-in-landscape-painting-now-at-the-whitney-museum/"
+    },
+    {
+      "title": "River at Dusk",
+      "kind": "painting",
+      "year": "2018",
+      "medium": "Oil on canvas",
+      "dimensions": "203.2 × 177.8 cm",
+      "collection": null,
+      "file": "02-river-at-dusk.jpg",
+      "credit": "© Matthew Wong Foundation / Artists Rights Society (ARS), New York. Courtesy Karma, New York",
+      "sourceUrl": "https://karmakarma.org/2018/10/24/matthew-wong-in-trance-at-the-aishti-foundaton/"
+    },
+    {
+      "title": "Day 3",
+      "kind": "painting",
+      "year": "2018",
+      "medium": "Oil on canvas",
+      "dimensions": "182.8 × 177.8 cm",
+      "collection": null,
+      "file": "03-day-3.jpg",
+      "credit": "© Matthew Wong Foundation / Artists Rights Society (ARS), New York. Courtesy Karma, New York",
+      "sourceUrl": "https://karmakarma.org/2019/01/03/matthew-wong-at-massimo-de-carlo-hong-kong/"
+    },
+    {
+      "title": "Dark Reverie",
+      "kind": "painting",
+      "year": "2018",
+      "medium": "Oil on canvas",
+      "dimensions": "76.2 × 101.6 cm",
+      "collection": null,
+      "file": "04-dark-reverie.jpg",
+      "credit": "© Matthew Wong Foundation / Artists Rights Society (ARS), New York. Courtesy Karma, New York",
+      "sourceUrl": "https://karmakarma.org/2019/06/23/matthew-wong-and-nicolas-party-in-away-in-the-hill/"
+    },
+    {
+      "title": "Mili's Corner",
+      "kind": "painting",
+      "year": "2019",
+      "medium": "Oil on canvas",
+      "dimensions": "60.9 × 50.8 cm",
+      "collection": null,
+      "file": "05-milis-corner.jpg",
+      "credit": "© Matthew Wong Foundation / Artists Rights Society (ARS), New York. Courtesy Karma, New York",
+      "sourceUrl": "https://karmakarma.org/2019/07/18/matthew-wong-and-gertrude-abercrombie-at-chateau-shatto/"
+    },
+    {
+      "title": "A Dream",
+      "kind": "painting",
+      "year": "2019",
+      "medium": "Oil on canvas",
+      "dimensions": "177.8 × 203.2 cm",
+      "collection": null,
+      "file": "06-a-dream.jpg",
+      "credit": "© Matthew Wong Foundation / Artists Rights Society (ARS), New York. Courtesy Karma, New York",
+      "sourceUrl": "https://karmakarma.org/2019/10/10/matthew-wong-service/"
+    }
+  ]
+}
