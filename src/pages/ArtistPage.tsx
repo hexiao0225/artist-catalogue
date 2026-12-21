@@ -149,6 +149,38 @@ export default function ArtistPage() {
           </section>
         )}
 
+        {artist.techniques?.map((t) => (
+          <section key={t.name} className="section technique">
+            <h2 className="section__title">Technique: {t.name}</h2>
+            <p className="technique__summary">{t.summary}</p>
+            <div className="technique__cols">
+              <div>
+                <h3 className="technique__label">How {artist.name.split(' ').at(-1)} uses it</h3>
+                <ul className="technique__list">
+                  {t.howTheyUseIt.map((x) => (
+                    <li key={x}>{x}</li>
+                  ))}
+                </ul>
+              </div>
+              {t.tryIt && t.tryIt.length > 0 && (
+                <div>
+                  <h3 className="technique__label">Try it</h3>
+                  <ol className="technique__list technique__list--steps">
+                    {t.tryIt.map((x) => (
+                      <li key={x}>{x}</li>
+                    ))}
+                  </ol>
+                </div>
+              )}
+            </div>
+            {t.lookAt && t.lookAt.length > 0 && (
+              <p className="technique__look">
+                <span className="technique__label">Look at</span> {t.lookAt.join(' · ')}
+              </p>
+            )}
+          </section>
+        ))}
+
         {artist.myNotes && artist.myNotes.length > 0 && (
           <section className="section">
             <h2 className="section__title">My notes</h2>
