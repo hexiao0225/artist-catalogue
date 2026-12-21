@@ -33,6 +33,19 @@ export interface Video {
 }
 
 /** Where you saw the work in person. */
+/** A painting technique the artist is known for, shown as its own section. */
+export interface Technique {
+  name: string
+  /** What the technique is, in general. */
+  summary: string
+  /** How this artist uses it. */
+  howTheyUseIt: string[]
+  /** Steps to try it yourself. */
+  tryIt?: string[]
+  /** Titles of works in this entry that show it. */
+  lookAt?: string[]
+}
+
 export interface Viewing {
   title: string
   venue: string
@@ -57,6 +70,7 @@ export interface ArtistFile {
   studyNotes: string[]
   /** Your own notes: what you took away, what to try next. */
   myNotes?: string[]
+  techniques?: Technique[]
   recommendedBy?: string | null
   seenAt?: Viewing | null
   status: StudyStatus

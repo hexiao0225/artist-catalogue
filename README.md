@@ -21,6 +21,7 @@ content/artists/maria-lassnig/
 2. Put the images next to it, about 1600px on the long edge. The first work in `works` becomes the cover.
 3. Fill in the JSON. `categories` lists one or more of `painting`, `bio-science`, `code`, `fibre`, `light` and `concept`; the first one decides the section the artist appears in. `status` is `to-study`, `studying` or `studied`. Your own observations go in `myNotes`.
    Films go in `videos` (YouTube and Vimeo play inline and appear in the slides). `kind: "film"` or `"performance"` tags a work.
+   `techniques` adds a section for a technique the artist is known for (`name`, `summary`, `howTheyUseIt`, optional `tryIt` steps and `lookAt` work titles).
    `seenAt` records the show where you saw the work in person.
 4. Commit to `main`. Vercel validates the content, builds the site and deploys it. A broken entry fails the build and the live site stays as it was.
 

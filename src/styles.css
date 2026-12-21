@@ -605,6 +605,55 @@ code {
   content: '—';
 }
 
+.technique__summary {
+  max-width: 760px;
+  margin: 0 0 36px;
+  font-family: var(--serif);
+  font-size: 22px;
+  line-height: 1.45;
+}
+
+.technique__cols {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+  gap: 32px 56px;
+}
+
+.technique__label {
+  display: block;
+  margin: 0 0 12px;
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.technique__list {
+  margin: 0;
+  padding-left: 1.2em;
+  font-family: var(--serif);
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.technique__list li + li {
+  margin-top: 10px;
+}
+
+.technique__look {
+  margin: 32px 0 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+}
+
+.technique__look .technique__label {
+  display: inline;
+  margin-right: 8px;
+  color: var(--ink);
+}
+
 .works {
   columns: 3 300px;
   column-gap: 32px;

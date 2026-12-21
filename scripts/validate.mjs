@@ -48,6 +48,14 @@ for (const slug of readdirSync(root)) {
     }
     need(w.kind == null || KINDS.includes(w.kind), `works[${i}].kind must be one of ${KINDS.join(', ')}`)
   })
+  need(a.techniques == null || Array.isArray(a.techniques), '"techniques" must be a list')
+  const titles = (a.works ?? []).map((w) => w.title)
+  ;(a.techniques ?? []).forEach((t, i) => {
+    need(typeof t.name === 'string' && t.name, `techniques[${i}] needs "name"`)
+    need(typeof t.summary === 'string' && t.summary, `techniques[${i}] needs "summary"`)
+    need(Array.isArray(t.howTheyUseIt) && t.howTheyUseIt.length > 0, `techniques[${i}].howTheyUseIt must be a non-empty list`)
+    for (const title of t.lookAt ?? []) need(titles.includes(title), `techniques[${i}].lookAt "${title}" is not a work in this entry`)
+  })
   need(a.videos == null || Array.isArray(a.videos), '"videos" must be a list')
   ;(a.videos ?? []).forEach((v, i) => {
     need(typeof v.title === 'string' && v.title, `videos[${i}] needs "title"`)
